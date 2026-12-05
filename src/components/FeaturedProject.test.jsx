@@ -3,10 +3,10 @@ import { render, screen } from '@testing-library/react'
 import { FeaturedProject } from './FeaturedProject'
 
 describe('FeaturedProject', () => {
-  it("renders the TJ's Kebab Centre case study with its tech tags", () => {
+  it('renders the restaurant ordering case study with its tech tags', () => {
     render(<FeaturedProject />)
     expect(
-      screen.getByRole('heading', { name: /TJ's Kebab Centre/ })
+      screen.getByRole('heading', { name: /Restaurant Ordering & Staff Management System/ })
     ).toBeInTheDocument()
     expect(screen.getByText('React Native')).toBeInTheDocument()
     expect(screen.getByText('Firebase')).toBeInTheDocument()
@@ -15,7 +15,7 @@ describe('FeaturedProject', () => {
     ).toBeInTheDocument()
   })
 
-  it('links to the real TJ\'s Kebab Centre GitHub repo, like the other project cards', () => {
+  it('links to the project\'s GitHub repo, like the other project cards', () => {
     render(<FeaturedProject />)
     expect(screen.getByRole('link')).toHaveAttribute(
       'href',

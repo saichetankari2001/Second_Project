@@ -6,7 +6,8 @@ describe('About', () => {
   it('renders the About heading and bio copy inside an #about section', () => {
     render(<About />)
     expect(screen.getByRole('heading', { name: 'About' })).toBeInTheDocument()
-    expect(screen.getByText(/TJ's Kebab Centre/)).toBeInTheDocument()
+    expect(screen.getByText(/ordering system for a Melbourne restaurant/)).toBeInTheDocument()
+    expect(screen.getByText(/Master of Information Technology graduate/)).toBeInTheDocument()
     expect(
       screen.getByText(/Swinburne University of Technology/)
     ).toBeInTheDocument()

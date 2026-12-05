@@ -1,6 +1,6 @@
 import './FeaturedProject.css'
 
-const TJS_KEBAB_URL = 'https://github.com/saichetankari2001/tjs-kebab-centre'
+const REPO_URL = 'https://github.com/saichetankari2001/tjs-kebab-centre'
 
 const TAGS = [
   { label: 'React', color: '#60a5fa' },
@@ -14,19 +14,20 @@ export function FeaturedProject() {
   return (
     <a
       className="featured-project"
-      href={TJS_KEBAB_URL}
+      href={REPO_URL}
       target="_blank"
       rel="noreferrer"
     >
       <div className="featured-project-badge">★ FEATURED CASE STUDY</div>
       <h3 className="featured-project-title">
-        TJ's Kebab Centre — Full-Stack Food Ordering Ecosystem
+        Restaurant Ordering & Staff Management System
       </h3>
       <p className="featured-project-summary">
-        A complete three-app ordering ecosystem built independently for a live
-        local restaurant — a customer web app, a React Native/Expo merchant
-        tablet app, and an admin panel, all syncing in real time via
-        Firestore.
+        A complete three-app ordering ecosystem built independently for a
+        Melbourne restaurant, replacing a fully manual process — a customer
+        web app, a React Native/Expo merchant tablet app, and an admin panel,
+        all syncing in real time via Firestore. It handled around 200 orders
+        a week in production.
       </p>
       <ul className="featured-project-highlights">
         <li>

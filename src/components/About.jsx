@@ -24,11 +24,11 @@ export function About() {
     <section className="about" id="about">
       <h2>About</h2>
       <p>
-        I'm a final-semester Master of Information Technology student
-        (Software Development specialisation) at Swinburne University of
-        Technology, based in Melbourne. I independently designed, built, and
-        deployed a live three-app production ordering system for TJ's Kebab
-        Centre — a real restaurant — handling everything from architecture
+        I'm a Master of Information Technology graduate (Software Development
+        specialisation) from Swinburne University of Technology, based in
+        Melbourne. I independently designed, built, and deployed a three-app
+        production ordering system for a Melbourne restaurant, handling
+        around 200 orders a week — everything from architecture
         and real-time data sync to security and deployment. I'm comfortable
         owning a project end-to-end and debugging across the full stack,
         from a React front end down to cloud infrastructure.

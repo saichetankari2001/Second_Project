@@ -23,7 +23,7 @@ describe('ProjectShowcase', () => {
     render(<ProjectShowcase />)
 
     expect(
-      screen.getByRole('heading', { name: /TJ's Kebab Centre/ })
+      screen.getByRole('heading', { name: /Restaurant Ordering & Staff Management System/ })
     ).toBeInTheDocument()
     expect(screen.getByText('booking-api')).toBeInTheDocument()
     expect(document.querySelector('section#project')).not.toBeNull()
@@ -35,7 +35,7 @@ describe('ProjectShowcase', () => {
     render(<ProjectShowcase />)
 
     expect(
-      screen.getByRole('heading', { name: /TJ's Kebab Centre/ })
+      screen.getByRole('heading', { name: /Restaurant Ordering & Staff Management System/ })
     ).toBeInTheDocument()
   })
 })
