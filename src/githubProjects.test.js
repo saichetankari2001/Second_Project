@@ -80,6 +80,21 @@ describe('fetchGithubProjects', () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1)
   })
 
+  it('ignores a list cached under the old project allowlist, so new projects show up at once', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue({
+      ok: true,
+      json: () => Promise.resolve(REPOS_RESPONSE),
+    })
+    const storage = createStorage()
+    // What visitors' browsers saved before the allowlist changed: a fresh cache of the old list.
+    storage.setItem('portfolio:github-projects', JSON.stringify({ timestamp: 1000, projects: [{ name: 'old-only' }] }))
+
+    const projects = await fetchGithubProjects({ fetchImpl, now: () => 2000, storage })
+
+    expect(fetchImpl).toHaveBeenCalledTimes(1)
+    expect(projects.map((p) => p.name)).toEqual(['booking-api', 'live-chat-room'])
+  })
+
   it('returns an empty array when the request fails', async () => {
     const fetchImpl = vi.fn().mockRejectedValue(new Error('network error'))
     const storage = createStorage()

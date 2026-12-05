@@ -1,7 +1,8 @@
 export const GITHUB_USERNAME = 'saichetankari2001'
 export const ALLOWED_REPOS = ['jobtrackr', 'budget-buddy', 'booking-api', 'live-chat-room', 'Agent_Chintu']
 
-const CACHE_KEY = 'portfolio:github-projects'
+// The allowlist is part of the key, so changing it never serves visitors a stale list.
+const CACHE_KEY = `portfolio:github-projects:${ALLOWED_REPOS.join(',')}`
 const CACHE_TTL_MS = 10 * 60 * 1000
 const DAY_MS = 24 * 60 * 60 * 1000
 

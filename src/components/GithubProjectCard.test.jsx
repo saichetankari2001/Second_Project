@@ -45,4 +45,20 @@ describe('GithubProjectCard', () => {
       screen.getByText(/synced from GitHub · pushed today/)
     ).toBeInTheDocument()
   })
+
+  it('adds a "Live site" link next to the GitHub link when the project is deployed', () => {
+    render(
+      <GithubProjectCard
+        project={{ ...CURATED_PROJECT, name: 'budget-buddy', url: 'https://github.com/saichetankari2001/budget-buddy' }}
+      />
+    )
+    expect(screen.getByRole('link', { name: /Live site/ })).toHaveAttribute(
+      'href',
+      'https://budget-buddy-1aur.vercel.app'
+    )
+    expect(screen.getByRole('link', { name: 'budget-buddy' })).toHaveAttribute(
+      'href',
+      'https://github.com/saichetankari2001/budget-buddy'
+    )
+  })
 })

@@ -9,6 +9,7 @@ export const PROJECT_DETAILS = {
     ],
   },
   'budget-buddy': {
+    liveUrl: 'https://budget-buddy-1aur.vercel.app',
     summary: 'Full-stack personal finance app with a conversational AI budgeting agent. Next.js 14, TypeScript, PostgreSQL, Prisma.',
     highlights: [
       'AI agent with 10 tools (start budget cycles, log expenses, add bills, track savings); one message can trigger several tool calls across up to 5 reasoning rounds.',

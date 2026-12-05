@@ -18,11 +18,10 @@ export function GithubProjectCard({ project }) {
   const summary = details?.summary || project.description
 
   return (
-    <motion.a
+    // An article, not one big link, so a deployed project can also offer a "Live site" link.
+    // The title link stretches over the whole card, so clicking anywhere still opens GitHub.
+    <motion.article
       className="github-card"
-      href={project.url}
-      target="_blank"
-      rel="noreferrer"
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4 }}
@@ -35,7 +34,9 @@ export function GithubProjectCard({ project }) {
           aria-hidden="true"
         />
       )}
-      <div className="github-card-title">{project.name}</div>
+      <a className="github-card-title" href={project.url} target="_blank" rel="noreferrer">
+        {project.name}
+      </a>
       <p className="github-card-desc">{summary}</p>
       {details?.highlights && (
         <ul className="github-card-highlights">
@@ -44,10 +45,15 @@ export function GithubProjectCard({ project }) {
           ))}
         </ul>
       )}
+      {details?.liveUrl && (
+        <a className="github-card-live" href={details.liveUrl} target="_blank" rel="noreferrer">
+          Live site ↗
+        </a>
+      )}
       <div className="github-card-sync">
         <span className="github-card-sync-dot" aria-hidden="true" />
         synced from GitHub · {formatRelativeTime(project.pushedAt)}
       </div>
-    </motion.a>
+    </motion.article>
   )
 }
