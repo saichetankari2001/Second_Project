@@ -1,5 +1,5 @@
 export const GITHUB_USERNAME = 'saichetankari2001'
-export const ALLOWED_REPOS = ['booking-api', 'live-chat-room', 'Agent_Chintu']
+export const ALLOWED_REPOS = ['jobtrackr', 'budget-buddy', 'booking-api', 'live-chat-room', 'Agent_Chintu']
 
 const CACHE_KEY = 'portfolio:github-projects'
 const CACHE_TTL_MS = 10 * 60 * 1000

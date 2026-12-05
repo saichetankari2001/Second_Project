@@ -16,7 +16,7 @@ function createStorage() {
 
 describe('ALLOWED_REPOS', () => {
   it('allowlists only the repos chosen for the portfolio', () => {
-    expect(ALLOWED_REPOS).toEqual(['booking-api', 'live-chat-room', 'Agent_Chintu'])
+    expect(ALLOWED_REPOS).toEqual(['jobtrackr', 'budget-buddy', 'booking-api', 'live-chat-room', 'Agent_Chintu'])
   })
 })
 

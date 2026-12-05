@@ -1,4 +1,22 @@
 export const PROJECT_DETAILS = {
+  jobtrackr: {
+    summary: 'Job application tracker with a Kanban board, interview-rate insights and AI-drafted follow-up emails. React + TypeScript frontend, Python FastAPI API, AWS infrastructure in Terraform.',
+    highlights: [
+      'Drag-and-drop Kanban board (mouse, touch and keyboard), plus insights on which resume versions and role types lead to interviews.',
+      'AI follow-up emails drafted by the Matilda LLM through a Python FastAPI service built for AWS Lambda; the API key stays server-side and the prompt is built only from validated fields.',
+      'AWS infrastructure (S3, CloudFront, API Gateway, Lambda, IAM, budget alert) defined in Terraform and deployed by GitHub Actions using OIDC, with no stored AWS keys.',
+      'Over 120 automated tests (Vitest + pytest), including keyboard drag and drop and timezone-safe dates, run in CI on every push.',
+    ],
+  },
+  'budget-buddy': {
+    summary: 'Full-stack personal finance app with a conversational AI budgeting agent. Next.js 14, TypeScript, PostgreSQL, Prisma.',
+    highlights: [
+      'AI agent with 10 tools (start budget cycles, log expenses, add bills, track savings); one message can trigger several tool calls across up to 5 reasoning rounds.',
+      'Falls back to computed numbers when the LLM times out or fails, so the coach never goes silent.',
+      'Daily AI coach check-ins via scheduled jobs and Web Push; JWT auth with ownership (IDOR) checks on every resource.',
+      '133+ unit and end-to-end tests (Vitest, Playwright, axe-core accessibility checks) in GitHub Actions.',
+    ],
+  },
   'booking-api': {
     summary: 'Express + TypeScript REST API for managing bookings, backed by PostgreSQL via Prisma.',
     highlights: [
